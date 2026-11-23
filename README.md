@@ -29,7 +29,7 @@ flowchart TD
   B -->|Mover| M1[Both managers submit tickets]
   M1 --> M2[Effective date: new access added, old access removed]
   M2 --> Z
-  B -->|Leaver| L1[InfoSec sets due date and scope]
+  B -->|Leaver| L1[Access team sets due date and scope]
   L1 --> L2{Immediate?}
   L2 -->|Yes| L3[Disable sign-in, revoke sessions within 1 hour]
   L2 -->|No| L4[Disable at end of last day]
@@ -52,21 +52,35 @@ The mover process will be similar to joiner. When the employee has accepted the 
 
 ## Leaver process
 
-Managers will submit a ticket filling out a Leaver template with the employee’s info. The InfoSec team will view the ticket, add a due date as to when the ticket should be started on and up to how much access should be removed by said date. Immediate terminations disable sign-in and revoke sessions right away; planned departures are disabled at the end of the last day. After sign-in is disabled, the remaining access is removed in stages, and the account is deleted after a retention period. Some of the leaver’s files or mailbox may be kept for their manager. Managers will be contacted if more information is needed and when the ticket has finally been resolved.
+Managers will submit a ticket filling out a Leaver template with the employee’s info. The access management team will view the ticket and add a due date for when the work should start and up to how much access should be removed by said date. Immediate terminations disable sign-in and revoke sessions right away; planned departures are disabled at the end of the last day. After sign-in is disabled, the remaining access is removed in stages, and the account is deleted after a retention period. Some of the leaver’s files or mailbox may be kept for their manager. Managers will be contacted if more information is needed and when the ticket has finally been resolved.
 
 ## Controls and evidence
 
 - Policies must address how and when managers should submit tickets.
-- InfoSec should have an SLA for onboarding and offboarding. An immediate termination can be started before HR updates the record, with HR confirmation to follow. Immediate termination will be done within 1 hour of the ticket and planned leavers will be disabled end of day. Joiners should be ready 3 days before their start date.
+- The access management team should have an SLA for onboarding and offboarding. An immediate termination can be started before HR updates the record, with HR confirmation to follow. Immediate termination will be done within 1 hour of the ticket and planned leavers will be disabled end of day. Joiners should be ready 3 days before their start date.
 - Everything will be tracked through a ticketing system. Where notes, updates,completion checklist of related task, and communications of any kind can be saved.
 - Quarterly access reviews will be done to make sure all employees have just enough access for their job role and not more. As well as keeping track of current and past employees status and access.
 
 ## Risks
 
-- A joiner could immediately resign and/or if they are a risk then permissions need to be removed immediately. If managers are not making a note that the matter is urgent then it could be missed.
-
+- If a joiner resigns immediately, or poses a risk, their access must be removed right away. If the manager doesn't mark the ticket urgent, it could be missed.
 - If managers overuse the "urgent" status of the ticket then the team could suffer fatigue and possibly miss an actual urgent ticket.
-
 - If tickets are not properly filled out or not submitted according to the agreed upon SLA then the ticket could be missed or take longer to do at any stage of the joiner/mover/leaver process.
+- Managers must also keep track of their tickets if they still need to be addressed or if say an employee changes their mind about leaving. If an employee changes their mind then access must remain for business continuity.
 
-- Managers must also keep track of their tickets if they still need to be addressed or if say an employee changed their mind. If so, the ticket should be closed.
+## AI Tools and Agents
+
+- Joiner (request and approval): an AI tool or agent gets access only after a request is made and the appointed owner approves it. There must always be a person named responsible to better control and limit the agent's access to information.
+- Least privilege: the AI tools follow the principle of Least Privilege. It will only have access to data and actions it needs in order to do its job. It will have limited privileges to prevent accidental deletions, overwrites, or exposure of sensitive information to non-company approved parties.
+- Logging and review: like a regular user in the company its actions will be logged and reviewed on a schedule. This will help make sure to keep track of incidents, behavior, and to review what access the tool has.
+- Leaver (removal): when it has been decided that the tool will be retired, then a clear plan will be executed making sure all of the tool's access and credentials are disabled and removed. Any related data is kept or deleted according to the retention period.
+
+
+
+| Risk                                                                             | Control                                                                                                                                      | Evidence                                                   |
+| -------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------- |
+| 1. Urgent termination missed                                                     | A separate "immediate termination" ticket type that alerts the access management team, with a 1-hour SLA                                     | Ticket timestamps showing when it was opened and completed |
+| 2. "Urgent" overused                                                             | A policy defining when "urgent" may be used, reviewed by a designated approver                                                               | Monthly count of urgent tickets per manager                |
+| 3. Incomplete or late tickets                                                    | Ticket templates with required fields, plus a submission policy with deadlines                                                               | Completed template fields, ticket history                  |
+| 4. Open tickets not tracked, or access changed by mistake after a change of mind | Managers review their open tickets and close or update them when plans change; the quarterly access review checks current and past employees | Quarterly review sign-off, closed-ticket notes             |
+| 5. An AI agent has more access than it needs                                     | Approval by named owner, least privilege, and scheduled, access reviews                                                                      | Approval record, access review sign-off, logs              |
