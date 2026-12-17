@@ -94,3 +94,20 @@ Managers will submit a ticket filling out a Leaver template with the employee’
 - **Exceptions:** If a user is unable to use MFA, the access management team and the user's manager must approve an exception. Each exception has an end date. The access team checks in with the user quarterly to see if the exception can end or needs to be extended, and reminds them why MFA protects the organization.
 - **Leavers and movers:** When a user leaves the organization, their MFA methods are removed when the account is disabled. When a user moves departments, their methods are re-checked for accuracy and updated if needed.
 - **Evidence:** A report can confirm each user's MFA enrollment and the methods used. When a user leaves, the same report confirms they are no longer enrolled. Tickets keep track of resets, lost or replaced devices, and exceptions. The access management team uses the tickets and reports in quarterly access reviews to make sure the users who need access are set up properly and those who don't have been removed.
+
+## NIST CSF 2.0 mapping
+
+This mapping is part of a fictional exercise. The company, tickets and controls are made up.
+
+| Control | CSF Function | CSF Category (ID) | Evidence (planned) |
+| --- | --- | --- | --- |
+| A separate "immediate termination" ticket type that alerts the access management team, with a 1-hour SLA | Protect, Govern | PR.AA, GV.PO | Ticket timestamps showing when it was opened and completed |
+| A policy defining when "urgent" may be used, reviewed by a designated approver | Govern | GV.PO, GV.OV | Monthly count of urgent tickets per manager |
+| Ticket templates with required fields, plus a submission policy with deadlines | Govern | GV.PO | Completed template fields, ticket history |
+| Managers review their open tickets and close or update them when plans change; the quarterly access review checks current and past employees | Protect | PR.AA | Quarterly review sign-off, closed-ticket notes |
+| Approval by named owner, least privilege, and scheduled access reviews | Protect | PR.AA | Approval record, access review sign-off, access review sheet with approver and date |
+| MFA is required at first login, and device resets need identity verification and approval | Protect | PR.AA | MFA enrollment report, reset and exception tickets |
+
+**Gaps:** There are no controls under Identify, Detect, Respond or Recover.
+
+**Note on evidence:** Evidence is described, not yet included in this repository. Samples are planned.
