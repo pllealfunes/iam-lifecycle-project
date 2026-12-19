@@ -111,3 +111,5 @@ This mapping is part of a fictional exercise. The company, tickets and controls 
 **Gaps:** There are no controls under Identify, Detect, Respond or Recover.
 
 **Note on evidence:** Evidence is described, not yet included in this repository. Samples are planned.
+
+See the [risk register](RISK_REGISTER.md) for 11 scored risks and how each links to the controls above.
