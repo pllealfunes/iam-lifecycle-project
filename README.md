@@ -105,7 +105,7 @@ This mapping is part of a fictional exercise. The company, tickets and controls 
 | A policy defining when "urgent" may be used, reviewed by a designated approver | Govern | GV.PO, GV.OV | Monthly count of urgent tickets per manager |
 | Ticket templates with required fields, plus a submission policy with deadlines | Govern | GV.PO | Completed template fields, ticket history |
 | Managers review their open tickets and close or update them when plans change; the quarterly access review checks current and past employees | Protect | PR.AA | Quarterly review sign-off, closed-ticket notes |
-| Approval by named owner, least privilege, and scheduled access reviews | Protect | PR.AA | Approval record, access review sign-off, access review sheet with approver and date |
+| AI agent Approval by named owner, least privilege, an expiration date, and scheduled access reviews | Protect | PR.AA | Approval record, access review sign-off, access review sheet with approver and date |
 | MFA is required at first login, and device resets need identity verification and approval | Protect | PR.AA | MFA enrollment report, reset and exception tickets |
 
 **Gaps:** There are no controls under Identify, Detect, Respond or Recover.
