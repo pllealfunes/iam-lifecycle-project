@@ -57,9 +57,9 @@ Managers will submit a ticket filling out a Leaver template with the employee’
 ## Controls and evidence
 
 - Policies must address how and when managers should submit tickets.
-- The access management team should have an SLA for onboarding and offboarding. An immediate termination can be started before HR updates the record, with HR confirmation to follow. Immediate termination will be done within 1 hour of the ticket and planned leavers will be disabled end of day. Joiners should be ready 3 days before their start date.
-- Everything will be tracked through a ticketing system. Where notes, updates,completion checklist of related task, and communications of any kind can be saved.
-- Quarterly access reviews will be done to make sure all employees have just enough access for their job role and not more. As well as keeping track of current and past employees status and access.
+- The access management team should have an SLA for on-boarding and off-boarding. An immediate termination can be started before HR updates the record, with HR confirmation to follow. Immediate termination will be done within 1 hour of the ticket and planned leavers will be disabled end of day. Joiners should be ready 3 days before their start date.
+- Everything will be tracked through a ticketing system. Notes, updates, completion checklists, and communications are saved there.
+- Quarterly access reviews will be done to make sure all employees have just enough access for their job role and not more. The reviews also check the status and access of current and past employees.
 
 ## Risks
 
@@ -83,7 +83,7 @@ Managers will submit a ticket filling out a Leaver template with the employee’
 | 2. "Urgent" overused                                                             | A policy defining when "urgent" may be used, reviewed by a designated approver                                                               | Monthly count of urgent tickets per manager                |
 | 3. Incomplete or late tickets                                                    | Ticket templates with required fields, plus a submission policy with deadlines                                                               | Completed template fields, ticket history                  |
 | 4. Open tickets not tracked, or access changed by mistake after a change of mind | Managers review their open tickets and close or update them when plans change; the quarterly access review checks current and past employees | Quarterly review sign-off, closed-ticket notes             |
-| 5. An AI agent has more access than it needs                                     | Approval by named owner, least privilege, and scheduled, access reviews                                                                      | Approval record, access review sign-off, logs              |
+| 5. An AI agent has more access than it needs                                     | Approval by named owner, least privilege, an expiration date, and scheduled, access reviews                                                                      | Approval record, access review sign-off, logs              |
 | 6. Sign-in without MFA, or a lost-device reset is abused                         | MFA is required at first login, and device resets need identity verification and approval                                                    | MFA enrollment report, reset and exception tickets         |
 
 ## MFA Policy
@@ -105,10 +105,10 @@ This mapping is part of a fictional exercise. The company, tickets and controls 
 | A policy defining when "urgent" may be used, reviewed by a designated approver | Govern | GV.PO, GV.OV | Monthly count of urgent tickets per manager |
 | Ticket templates with required fields, plus a submission policy with deadlines | Govern | GV.PO | Completed template fields, ticket history |
 | Managers review their open tickets and close or update them when plans change; the quarterly access review checks current and past employees | Protect | PR.AA | Quarterly review sign-off, closed-ticket notes |
-| AI agent Approval by named owner, least privilege, an expiration date, and scheduled access reviews | Protect | PR.AA | Approval record, access review sign-off, access review sheet with approver and date |
+| Approval by named owner, least privilege, an expiration date, and scheduled access reviews | Protect | PR.AA | Approval record, access review sign-off, access review sheet with approver and date |
 | MFA is required at first login, and device resets need identity verification and approval | Protect | PR.AA | MFA enrollment report, reset and exception tickets |
 
-**Gaps:** There are no controls under Identify, Detect, Respond or Recover.
+**Gaps:** There are no controls under Identify, Detect, Respond or Recover. The risk register also lists gaps for mover access (R5), external AI tools (R8, PR.DS) and security training (R11, PR.AT).
 
 **Note on evidence:** Evidence is described, not yet included in this repository. Samples are planned.
 
